@@ -1,0 +1,49 @@
+.container{
+    display: grid;
+    grid-template-rows: 2fr 5fr;
+    min-height: 100vh;
+}
+
+.scoreSpace{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+}
+
+.Playerscores {
+    display: grid;
+    text-align: center;
+    color: rgb(165, 165, 165);;
+    
+}
+
+.bottom{
+    display: grid;
+    grid-template-columns:1fr 2fr 1fr;
+}
+
+.cell{
+    border: 2px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    cursor: pointer;
+    height: 150px;
+    width: auto;
+}
+
+*{
+    background-color: rgba(0, 0, 0, 0.685);
+    color: rgb(165, 165, 165);
+}
+
+.name{
+    display: grid;
+    padding: 10px;
+}
+
+
+input{
+    border: 1px solid white;
+}
+
